@@ -1,0 +1,7 @@
+{
+  "name": "DelayRadar",
+  "dataColors": ["#0B2545", "#13A89E", "#F2A541", "#D64545", "#6C8EAD", "#8AB17D"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#0B2545"
+}
